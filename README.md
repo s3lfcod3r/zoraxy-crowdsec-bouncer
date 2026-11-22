@@ -28,7 +28,7 @@
 
 This Docker image combines [Zoraxy](https://github.com/tobychui/zoraxy) — a modern HTTP reverse proxy — with the [CrowdSec bouncer plugin](https://github.com/AnthonyMichaelTDM/zoraxy_crowdsec_bouncer), which blocks malicious IPs automatically. It is for Unraid and Docker users who already run (or want to run) CrowdSec. **CrowdSec itself is not included** — you need your own CrowdSec instance (LAPI).
 
-Part of the **Self** family (SelfMailer, SelfStream, SelfArchiver, SelfDashboard …) — same deploy style (GHCR → Unraid).
+Part of the **Self** family (SelfMailer, SelfArchiver, SelfDashboard …) — same deploy style (GHCR → Unraid).
 
 > **TL;DR** — plugin pre-installed · `config.yaml` from container variables · auto-update every 12 h · CrowdSec not included
 
@@ -378,7 +378,7 @@ docker compose up -d --build
 
 Dieses Docker-Image kombiniert [Zoraxy](https://github.com/tobychui/zoraxy) — einen modernen HTTP-Reverse-Proxy — mit dem [CrowdSec-Bouncer-Plugin](https://github.com/AnthonyMichaelTDM/zoraxy_crowdsec_bouncer), das bösartige IPs automatisch blockiert. Es ist für Unraid- und Docker-Nutzer, die CrowdSec schon betreiben (oder betreiben wollen). **CrowdSec selbst ist nicht enthalten** — du brauchst eine eigene CrowdSec-Instanz (LAPI).
 
-Teil der **Self**-Familie (SelfMailer, SelfStream, SelfArchiver, SelfDashboard …) — gleicher Deploy-Stil (GHCR → Unraid).
+Teil der **Self**-Familie (SelfMailer, SelfArchiver, SelfDashboard …) — gleicher Deploy-Stil (GHCR → Unraid).
 
 > **Kurz** — Plugin vorinstalliert · `config.yaml` aus Container-Variablen · Auto-Update alle 12 h · CrowdSec nicht enthalten
 
