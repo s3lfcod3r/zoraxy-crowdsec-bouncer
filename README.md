@@ -319,7 +319,7 @@ After the first start:
 | **No bans / empty `cscli decisions list`** | Zoraxy logs mounted into CrowdSec (`/var/log/zoraxy/zr_*.log` visible in the container)? `acquis.yaml` with `type: zoraxy`? `cscli collections install raithmir/zoraxy-logs` done? Traffic going through proxy rules with the plugin **tag**? |
 | **Port already in use** | Change the host port in the Unraid container settings (left value only!) |
 
-> **💡 Tip:** the plugin files are copied into the plugin volume **only if the plugin binary is missing there**. To get a newer plugin version from the image, delete `/mnt/user/appdata/zoraxy/plugin/zoraxycrowdsecbouncer/` and restart the container.
+> **💡 Tip:** the plugin in the volume is compared with the image **on every start** and replaced if it differs. A newer plugin version therefore arrives with the image update — nothing to delete by hand.
 
 <a id="en-security"></a>
 
@@ -669,7 +669,7 @@ Nach dem ersten Start:
 | **Keine Bans / leere `cscli decisions list`** | Zoraxy-Logs in CrowdSec eingebunden (`/var/log/zoraxy/zr_*.log` im Container sichtbar)? `acquis.yaml` mit `type: zoraxy` da? `cscli collections install raithmir/zoraxy-logs` ausgeführt? Läuft Traffic über Proxy-Regeln mit dem Plugin-**Tag**? |
 | **Port schon belegt** | Host-Port in den Unraid-Container-Einstellungen ändern (nur den linken Wert!) |
 
-> **💡 Tipp:** Die Plugin-Dateien werden **nur dann** ins Plugin-Volume kopiert, wenn die Plugin-Datei dort fehlt. Für eine neuere Plugin-Version aus dem Image `/mnt/user/appdata/zoraxy/plugin/zoraxycrowdsecbouncer/` löschen und den Container neu starten.
+> **💡 Tipp:** Das Plugin im Volume wird **bei jedem Start** mit dem Image verglichen und bei Abweichung ersetzt. Eine neuere Plugin-Version kommt also mit dem Image-Update — von Hand löschen ist nicht nötig.
 
 <a id="de-sicherheit"></a>
 
