@@ -6,6 +6,8 @@ Neueste Version zuerst. Die Versionen folgen der eingebauten **Zoraxy**-Version;
 ---
 
 ## 3.3.5 · October 2026
+- 🇬🇧 December: plugin **v1.2.3 → v1.2.4** (faster ban lookups, correct visitor IP behind Cloudflare); auto-update now skips Zoraxy **pre-releases** (`-rc`).
+- 🇩🇪 Dezember: Plugin **v1.2.3 → v1.2.4** (schnellere Sperr-Abfrage, richtige Besucher-IP hinter Cloudflare); Auto-Update überspringt jetzt Zoraxy-**Vorabversionen** (`-rc`).
 - 🇬🇧 Zoraxy **v3.3.5-rc1 → v3.3.5-rc4** (plugin stays **v1.2.3**); license switched to **all rights reserved** for the own files; README in Self standard; plugin build stage **Alpine 3.20 → 3.24** (3.20 is end of life).
 - 🇩🇪 Zoraxy **v3.3.5-rc1 → v3.3.5-rc4** (Plugin bleibt **v1.2.3**); Lizenz der eigenen Dateien auf **alle Rechte vorbehalten** umgestellt; README nach Self-Standard; Bau-Stufe fürs Plugin **Alpine 3.20 → 3.24** (3.20 bekommt keine Updates mehr).
 

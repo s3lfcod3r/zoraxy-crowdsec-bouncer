@@ -10,7 +10,7 @@
 [![License](https://img.shields.io/badge/license-All%20rights%20reserved%20%2B%20third%20party-8A9CAA)](LICENSE)
 ![Version](https://img.shields.io/badge/version-3.3.5-33A78C)
 ![Zoraxy](https://img.shields.io/badge/zoraxy-v3.3.5--rc4-1F7763)
-![Plugin](https://img.shields.io/badge/plugin-v1.2.3-43D3AD)
+![Plugin](https://img.shields.io/badge/plugin-v1.2.4-43D3AD)
 ![Deploy](https://img.shields.io/badge/deploy-GHCR%20%E2%86%92%20Unraid-6F95AD)
 [![Ko-fi](https://img.shields.io/badge/Ko--fi-support%20me-FF5E5B?logo=ko-fi&logoColor=white)](https://ko-fi.com/s3lfcod3r)
 

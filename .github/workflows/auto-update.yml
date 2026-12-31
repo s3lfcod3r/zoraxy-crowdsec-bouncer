@@ -33,9 +33,10 @@ jobs:
         run: |
           # Angemeldet abfragen: ohne Token teilen sich alle Runner einer IP 60 Abfragen
           # pro Stunde, dann scheitert der Lauf. Bei Fehlschlag nur Warnung, kein roter Lauf.
+          # Nur fertige Versionen: Zoraxy markiert -rc-Ausgaben nicht als Vorabversion.
           TAG=""
           for i in 1 2 3; do
-            TAG=$(gh api repos/tobychui/zoraxy/releases/latest --jq '.tag_name' 2>/dev/null) && [ -n "$TAG" ] && [ "$TAG" != "null" ] && break
+            TAG=$(gh api 'repos/tobychui/zoraxy/releases?per_page=100' --jq '[.[] | select((.draft or .prerelease) | not) | .tag_name | select(test("^v[0-9]+[.][0-9]+[.][0-9]+$"))] | max_by(ltrimstr("v") | split(".") | map(tonumber)) // empty' 2>/dev/null) && [ -n "$TAG" ] && [ "$TAG" != "null" ] && break
             TAG=""
             sleep 10
           done
@@ -121,7 +122,7 @@ jobs:
         if: steps.needs_update.outputs.update == 'true'
         run: |
           git config user.name "s3lfcod3r"
-          git config user.email "info@selfcoder.de"
+          git config user.email "s3lfcod3r@users.noreply.github.com"
           git add Dockerfile
           git commit -m "Auto-update: Zoraxy ${{ steps.current.outputs.zoraxy }} -> ${{ steps.needs_update.outputs.zoraxy }}, Plugin ${{ steps.current.outputs.plugin }} -> ${{ steps.needs_update.outputs.plugin }}"
           git push
