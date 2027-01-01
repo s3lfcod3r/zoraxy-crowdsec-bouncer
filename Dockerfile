@@ -1,6 +1,6 @@
 # Versionen – werden automatisch durch auto-update.yml aktualisiert
 ARG ZORAXY_VERSION=v3.3.5
-ARG PLUGIN_VERSION=v1.2.4
+ARG PLUGIN_VERSION=v1.2.5
 
 # Plugin in einer Hilfsstufe holen: das Zoraxy-Image entfernt apk aus seinem
 # finalen Image, dort lässt sich nichts mehr nachinstallieren.
